@@ -58,19 +58,19 @@
     }
   },
   "dependencies": {
-    "@_linked/auth": "^3.21.0",
-    "@_linked/core": "^2.46.0",
-    "@_linked/primitives": "^1.10.0",
-    "@_linked/react": "^2.1.0",
-    "@_linked/schema": "^1.9.2",
-    "@_linked/server-utils": "^1.17.0",
-    "@_linked/sioc": "^1.6.2",
+    "@_linked/auth": "^4.0.0",
+    "@_linked/core": "^3.0.0",
+    "@_linked/primitives": "^2.0.0",
+    "@_linked/react": "^3.0.0",
+    "@_linked/schema": "^2.0.0",
+    "@_linked/server-utils": "^2.0.0",
+    "@_linked/sioc": "^2.0.0",
     "google-libphonenumber": "3.2.33",
     "react-international-phone": "4.0.4",
     "react-router-dom": "^6.22.3"
   },
   "devDependencies": {
-    "@_linked/cli": "^1.61.0",
+    "@_linked/cli": "^2.0.0",
     "@capacitor/app": "^7.0.0",
     "@capacitor/core": "^7.0.0",
     "@capacitor/dialog": "^7.0.0",
