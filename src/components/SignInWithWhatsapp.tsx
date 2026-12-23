@@ -47,6 +47,7 @@ export const SigninWithWhatsappButton = ({
   const [isLoading, setLoading] = React.useState(false);
   const [showPhoneError, setShowPhoneError] = React.useState(false);
   const [sendError, setSendError] = React.useState(false);
+  const [verifyError, setVerifyError] = React.useState(false);
   // Present only when the backend could not use a cookie-backed session (for
   // example, an iOS WebView calling the staging origin).
   const [otpChallenge, setOTPChallenge] = React.useState<string>();
@@ -62,6 +63,7 @@ export const SigninWithWhatsappButton = ({
 
   const validateOTP = (phone: string, otp: string) => {
     if (!phone || !otp) return;
+    setVerifyError(false);
     Server.call(
       packageName,
       'validateOTPWhatsapp',
@@ -86,7 +88,7 @@ export const SigninWithWhatsappButton = ({
       } else {
         onSuccess(false);
       }
-    });
+    }).catch(() => setVerifyError(true));
   };
 
   const sendWhatsappMessage = (phone: string) => {
@@ -187,6 +189,11 @@ export const SigninWithWhatsappButton = ({
               ))}
             </InputOTPGroup>
           </InputOTP>
+          {verifyError && (
+            <div className={style.phoneError} role="alert">
+              Could not check the code. Please enter it again.
+            </div>
+          )}
         </div>
       )}
     </>

@@ -1,6 +1,6 @@
 import './types.js';
 export * from './auth/SocialLoginClient.js';
-import './ontologies/capacitor.register.js';
+import './ontologies/index.js';
 
 //SHAPES FIRST
 import './shapes/index.js';

@@ -42,7 +42,7 @@ export const SigninWithAppleButton = ({
     let result: AuthenticationResult | undefined;
     try {
       onLoadingChange?.(true);
-      // the server issues the nonce and redeems it once (@_linked/auth 3)
+      // the server issues the nonce and redeems it once (@_linked/auth)
       result = await signinWithApple(auth, scopes.split(/\s+/).filter(Boolean));
     } catch (error) {
       const loginError = classifySocialLoginError(error);

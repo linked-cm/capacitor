@@ -2,12 +2,15 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix vann: <http://purl.org/vocab/vann/> .
 @prefix schema: <http://schema.org/> .
 
 capacitor:
     a owl:Ontology ;
     dcterms:description "Native app helpers for sign-in, safe area, location, and updates."@en ;
-    dcterms:title "Linked capacitor"@en .
+    dcterms:title "Linked capacitor"@en ;
+    vann:preferredNamespacePrefix "capacitor" ;
+    vann:preferredNamespaceUri "https://linked.cm/ont/capacitor/" .
 
 capacitor:LocationUpdateAction
     a owl:Class ;

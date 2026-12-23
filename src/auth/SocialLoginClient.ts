@@ -239,7 +239,7 @@ export function isAppleLoginSupported(): boolean {
 /**
  * A random base64url nonce, generated on the device.
  *
- * @deprecated `@_linked/auth` 3 only accepts nonces it issued itself (`createOAuthNonce`), and
+ * @deprecated `@_linked/auth` only accepts nonces it issued itself (`createOAuthNonce`), and
  * rejects an Apple sign-in that carries any other nonce. `loginWithApple` no longer uses this.
  */
 export function createAppleNonce(): string {
@@ -344,7 +344,7 @@ export type AppleSigninAuth = {
 };
 
 /**
- * Sign in with Apple the way `@_linked/auth` 3 verifies it: ask the server for a single-use
+ * Sign in with Apple the way `@_linked/auth` verifies it: ask the server for a single-use
  * nonce, request the identity token with it, and send both back to `signinOAuth`.
  *
  * @param login the prompt to run; replaceable for tests
